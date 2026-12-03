@@ -11,6 +11,7 @@ export default defineConfig({
     react(),
     tailwindcss()
   ],
+  base: "/dist/",
   resolve: {
     alias: {
       "@": path.resolve(__dirname, "./src"),
