@@ -1,0 +1,43 @@
+@import "tailwindcss";
+
+/* body {
+  font-family: 'Onest Variable', sans-serif;
+  font-weight: 400;
+  font-style: normal;
+} */
+
+/* body {
+  font-family: 'Fredoka Variable', sans-serif;
+  font-weight: 400;
+  font-style: normal;
+} */
+
+/* body {
+  font-family: 'Funnel Sans Variable', sans-serif;
+  font-weight: 400;
+  font-style: normal;
+} */
+
+.family-bricolage {
+  font-family: 'Bricolage Grotesque Variable', sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.family-unbounded {
+  font-family: 'Unbounded Variable', sans-serif;
+  font-weight: 900;
+  font-style: normal;
+}
+
+.family-syne {
+  font-family: 'Syne Variable', sans-serif;
+  font-weight: 800;
+  font-style: normal;
+}
+
+body {
+  font-family: 'Space Grotesk Variable', sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}
