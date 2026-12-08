@@ -1,0 +1,59 @@
+@import 'tailwindcss';
+@import 'tw-animate-css';
+@import 'shadcn/tailwind.css';
+
+@custom-variant dark (&:is(.dark *));
+
+@theme inline {
+  --font-sans: 'Bricolage Grotesque Variable', sans-serif;
+  --font-mono: 'Geist Mono', 'Geist Mono Fallback';
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-primary: var(--primary);
+  --color-blue: var(--blue);
+  --color-yellow: var(--yellow);
+  --color-green: var(--green);
+  --color-red: var(--red);
+  --color-card: var(--card);
+  --color-border: var(--border);
+  --color-ring: var(--ring);
+  --radius-sm: calc(var(--radius) * 0.6);
+  --radius-md: calc(var(--radius) * 0.8);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) * 1.4);
+  --radius-2xl: calc(var(--radius) * 1.8);
+  --radius-3xl: calc(var(--radius) * 2.2);
+  --radius-4xl: calc(var(--radius) * 2.6);
+}
+
+:root {
+  color-scheme: light;
+  --background: #ffffff;
+  --foreground: #112c4d;
+  --primary: #112c4d;
+  --blue: #1671cf;
+  --yellow: #f3c63e;
+  --green: #2b9b67;
+  --red: #e25a50;
+  --card: #ffffff;
+  --border: #e5ebf1;
+  --ring: #1671cf;
+  --radius: 0.875rem;
+}
+
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; background: var(--background); }
+body { margin: 0; background: var(--background); color: var(--foreground); font-family: 'Bricolage Grotesque Variable', sans-serif; }
+a { text-decoration: none; }
+::selection { background: var(--yellow); color: var(--primary); }
+.brand-mark { display: grid; width: 29px; height: 29px; grid-template-columns: repeat(2, 1fr); gap: 3px; transform: rotate(-8deg); }
+.brand-mark span { border-radius: 4px; background: var(--blue); }
+.brand-mark span:nth-child(2) { background: var(--yellow); }
+.brand-mark span:nth-child(3) { background: var(--green); }
+.brand-mark span:nth-child(4) { background: var(--red); }
+.plan-card { transition: transform 180ms ease, box-shadow 180ms ease; }
+.plan-card:hover { transform: translateY(-4px); box-shadow: 0 18px 40px rgb(17 44 77 / 9%); }
+.featured { transform: translateY(-4px); }
+.provider-card { transition: background-color 180ms ease, transform 180ms ease; }
+.provider-card:hover { transform: translateY(-3px); }
+@media (prefers-reduced-motion: reduce) { *, *::before, *::after { scroll-behavior: auto !important; transition-duration: 0.01ms !important; animation-duration: 0.01ms !important; } }
