@@ -14,6 +14,9 @@ import {
   Wrench,
 } from 'lucide-react'
 
+import isis_logo from '../public/isis-internet-logo.png'
+import telecom_hero from '../public/telecom-hero.png'
+
 const plans = [
   {
     name: 'Plan Básico',
@@ -85,7 +88,7 @@ const capabilities = [
 export function BrandMark() {
   return (
     <a href="/" className="flex shrink-0 items-center">
-      <img src="/isis-internet-logo.png" alt="ISIS Internet + Televisión" className="h-14 w-20 object-contain" />
+      <img src={isis_logo} alt="ISIS Internet + Televisión" className="h-14 w-20 object-contain" />
     </a>
   )
 }
@@ -132,7 +135,7 @@ function Hero() {
           </div>
         </div>
         <div className="relative min-h-[330px] overflow-hidden rounded-[2rem] bg-blue/10 sm:min-h-[440px] lg:min-h-[510px]">
-          <img src="/telecom-hero.png" alt="Familia disfrutando televisión e internet en casa" className="absolute inset-0 h-full w-full object-cover object-center" />
+          <img src={telecom_hero} alt="Familia disfrutando televisión e internet en casa" className="absolute inset-0 h-full w-full object-cover object-center" />
           <div className="absolute bottom-5 left-5 flex items-center gap-3 rounded-2xl bg-white/95 px-4 py-3 shadow-lg sm:bottom-7 sm:left-7 sm:px-5 sm:py-4">
             <span className="grid size-11 place-items-center rounded-xl bg-green/10 text-green"><Wifi aria-hidden="true" size={22} /></span>
             <span><span className="block text-sm font-extrabold text-primary">Fibra que sí se siente</span><span className="mt-0.5 block text-xs text-primary/60">Estabilidad para todo tu hogar</span></span>
