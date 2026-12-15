@@ -1,16 +1,13 @@
-import '@fontsource-variable/bricolage-grotesque'
 import { StrictMode } from 'react'
 import { createRoot } from 'react-dom/client'
+
+import './index.css'
+
+import '@fontsource-variable/bricolage-grotesque'
+
 import App from './App'
-import './app/globals.css'
 
-const rootElement = document.getElementById('root')
-
-if (!rootElement) {
-  throw new Error('No se encontró el elemento raíz de la aplicación.')
-}
-
-createRoot(rootElement).render(
+createRoot(document.getElementById('root')!).render(
   <StrictMode>
     <App />
   </StrictMode>,
