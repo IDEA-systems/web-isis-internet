@@ -27,9 +27,6 @@ type HireRequest = {
   address: string;
 };
 
-const TELEGRAM_API = import.meta.env.VITE_TELEGRAM_URL;
-const TELEGRAM_USER = import.meta.env.VITE_TELEGRAM_USER
-
 function isGoogleMapsLocation(location: string) {
   const value = location.trim();
   const looksLikeUrl = /^https?:\/\//i.test(value)
@@ -94,20 +91,17 @@ export default function HireRequest() {
     setIsSending(true);
 
     try {
-      const message = [
-        "Solicitud de instalación desde Web ISIS Internet\n",
-        `Cliente: ${fullName}`,
-        `Teléfono: ${phone}`,
-        `Email: ${email}`,
-        `Plan: ${plan}`,
-        `Ubicación: ${ubicacion}`,
-        `Dirección: ${address}`,
-      ].join(`\n`);
+      const request: HireRequest = {
+        type: "hire",
+        fullName,
+        email,
+        phone,
+        plan,
+        ubicacion,
+        address,
+      };
 
-      await axios.post(TELEGRAM_API, {
-        chat_id: TELEGRAM_USER,
-        text: message
-      });
+      await axios.post("/api/index.php", request);
 
       setNotice({
         type: "success",
