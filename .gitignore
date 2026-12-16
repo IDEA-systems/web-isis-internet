@@ -5,6 +5,7 @@
 
 # build output
 /build
+/api/.ini*
 
 # debug
 npm-debug.log*
@@ -14,7 +15,6 @@ yarn-error.log*
 
 # env files
 .env*
-.ini*
 
 # vercel
 .vercel
