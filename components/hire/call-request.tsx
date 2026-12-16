@@ -8,6 +8,9 @@ import {
   Wifi 
 } from "lucide-react";
 
+const TELEGRAM_API = import.meta.env.VITE_TELEGRAM_URL;
+const TELEGRAM_USER = import.meta.env.VITE_TELEGRAM_USER;
+
 type FormNotice = { 
   type: "success" | "error"; 
   message: string 
@@ -25,9 +28,9 @@ export default function CallRequest() {
     setNotice(null);
 
     try {
-      await axios.post("/api/index.php", {
-        type: "call",
-        phone,
+      await axios.post(TELEGRAM_API, {
+        chat_id: TELEGRAM_USER,
+        text: `Solicitud de contacto desde Web ISIS Internet: ${phone}`
       });
 
       setNotice({
