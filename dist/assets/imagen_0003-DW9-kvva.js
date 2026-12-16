@@ -1,0 +1,1 @@
+var e=`/dist/assets/imagen_0003-XtZUxU3c.png`;export{e as t};
